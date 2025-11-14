@@ -1,0 +1,204 @@
+/* FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@200..700&display=swap');
+
+/* VARIABLES */
+:root {
+    --primary-color: #FB6A27;
+    --dark-color: #0F0F0F;
+    --gray-color: gray;
+
+    --h1-font-size: 33px;
+    --h2-font-size: 32px;
+    --small-font-size: 14px;
+}
+
+/* RESET CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* GLOBAL CSS */
+section {
+    padding: 70px 0;
+}
+
+section .section-title {
+    font-size: var(--h2-font-size);
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.btn-orange {
+    background-color: var(--primary-color);
+    color: white;
+}
+.btn-orange:hover {
+    background-color: var(--dark-color);
+    color: white;
+}
+
+.text-orange {
+    color: var(--primary-color);
+}
+
+.text-dark {
+    color: var(--dark-color);
+}
+
+.fs-7 {
+    font-size: var(--small-font-size);
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: var(--primary-color);
+}
+
+/* CSS PER SECTION */
+
+/* NAVBAR */
+.navbar .nav-item .nav-link:hover,
+.navbar .nav-item .nav-link.active {
+    color: var(--primary-color);
+}
+
+/* HEADER */
+.header-section .header-title {
+    font-size: var(--h1-font-size);
+}
+
+.header-section .header-skill {
+    color: var(--dark-color);
+}
+
+.header-section .header-skill:hover {
+    color: var(--primary-color);
+}
+
+.header-section .header-skill i {
+    transition: .3s;
+}
+
+.header-section .header-skill:hover i{
+    transform: rotate(-45deg);
+}
+
+.skills-section .skill-img {
+    width: 90%;
+}
+
+.header-section .header-img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 20px;
+    border: 5px solid var(--orange-color); /* Sesuaikan dengan warna orange Anda */
+    box-shadow: 0 15px 40px rgba(255, 107, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.header-section .header-img:hover {
+    transform: scale(1.05);
+}
+
+
+/* portfolio */
+.portfolio-section .card .card-img-top {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+@media screen and (max-width: 768px){
+    .portfolio-section .card .card-img-top{
+        height: 100px;
+    }
+}
+
+/* SKILLS */
+.skills-section, footer {
+    background-color: #030304;
+}
+
+.skills-section .progress-bar {
+    width: 100%;
+    height: 10px;
+    border-radius: 10px;
+    background-color: var(--gray-color);
+}
+
+.skills-section .progress-bar .progress {
+    background-color: var(--primary-color);
+}
+
+
+/* contact */
+.contact-section {
+    background-color: #b9b9ca;
+}
+
+/* gambar pada halaman skil */
+.skills-img-wrapper {
+    position: relative;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.skills-img-wrapper img {
+    transition: transform 0.3s ease;
+}
+
+.skills-img-wrapper:hover img {
+    transform: scale(1.05);
+}
+
+/* halaman time line */
+.timeline-section .row {
+    transition: all 0.3s ease;
+}
+
+.timeline-section .row:hover {
+    background-color: rgba(255, 119, 0, 0.05);
+    transform: translateX(5px);
+}
+
+.badge {
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+}
+
+.certificates .card {
+    transition: all 0.3s ease;
+}
+
+.certificates .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(255, 119, 0, 0.2);
+}
+
+.certificates .card-img-top {
+    transition: transform 0.3s ease;
+}
+
+.certificates .card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
